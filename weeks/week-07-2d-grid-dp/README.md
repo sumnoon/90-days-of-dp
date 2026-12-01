@@ -23,7 +23,7 @@
 - [x] ⭐ LC 63 Unique Paths II ([notes](notes/lc0063_unique_paths_ii.md))
 - [x] ⭐ LC 64 Minimum Path Sum ([notes](notes/lc0064_minimum_path_sum.md))
 - [x] LC 120 Triangle ([notes](notes/lc0120_triangle.md))
-- [ ] LC 931 Minimum Falling Path Sum
+- [x] LC 931 Minimum Falling Path Sum ([notes](notes/lc0931_minimum_falling_path_sum.md))
 - [ ] ⭐ LC 221 Maximal Square
 - [ ] ⭐ LC 174 Dungeon Game
 - [ ] LC 329 Longest Increasing Path in a Matrix
